@@ -1,0 +1,29 @@
+275,651 bytes Max BTC export size (2,205,208 samples)
+
+
+256 bytes per page (2048 samples) = 1,076.76171875 pages per export
+
+4125 bytes per second @ 33,000 hz = 66.82 seconds
+
+
+
+2048 samples x 1000 pages = 2,048,000 samples per export
+
+
+sample offsets: (for exporting batches)
+section  pages             offsets
+ 1 -    1 to 1000           0 to  2,048,001 = 2048001 bytes WAV = 256,000 bytes BTC
+ 2 - 1001 to 2000   2,048,000 to  4,096,001  (all sections)
+ 3 - 2001 to 3000   4,096,000 to  6,144,001
+ 4 - 3001 to 4000   6,144,000 to  8,192,001
+ 5 - 4001 to 5000   8,192,000 to 10,240,001
+ 6 - 5001 to 6000  10,240,000 to 12,288,001
+ 7 - 6001 to 7000  12,288,000 to 14,336,001
+ 8 - 7001 to 8000  14,336,000 to 16,384,001
+ 9 - 8001 to 9000  16,384,000 to 18,432,001
+10 - 9001 to 10000 18,432,000 to 20,480,001
+
+
+Section_Offset_Begin = (Section-1) * 2,048,000
+Section_Offset_End   =  (Section)  * 2,048,000
+

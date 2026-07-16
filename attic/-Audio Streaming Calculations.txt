@@ -1,0 +1,25 @@
+
+
+Audio Only Streaming
+load 512 bytes of audio (0.00625 sec) + play 512 bytes of audio (0.124 sec) = 0.13025 sec 
+
+95.2% duty cycle
+
+
+
+audio bytes - time
+512      0.124 sec (play)
+25       0.00625   (load)   25.806451612903226
+537      0.13025   (total)
+duty cycle - 95.2% of time spend playing audio (acceptable)
+
+
+
+
+
+512 bytes = 0.13025 seconds
+largest prodos file = 16,777,216 bytes
+4,268 seconds = 71.13 minutes max per file
+
+142 minutes per 32MB disk image
+
